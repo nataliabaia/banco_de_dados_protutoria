@@ -1,0 +1,1 @@
+SELECT * FROM protutoria_x.professores_x;
